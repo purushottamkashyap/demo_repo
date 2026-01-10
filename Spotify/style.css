@@ -1,0 +1,359 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+   margin: 0;
+   font-family: "Montserrat", sans-serif;
+   padding: 0;
+    background: #000;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* header */
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    width: 100vw;
+    height: 72px;
+    margin: auto;
+}
+
+header .left{
+    display: flex;
+    align-items: center;
+    width: 50%;
+}
+header .logo{
+    width: 72px;
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header  .home{
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background: #121212;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 8px;
+}
+
+header .search-bar{
+    margin-left: 15px;
+    background: #121212;
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 45px;
+    border-radius: 50px;
+}
+header input{
+    width: 78%;
+    background-color: #121212;
+    border: none;
+    color: #808080;
+    font-size: 1.1rem;
+    border-right: 1px solid #808080;
+    height: 35px;
+}
+header input:focus{
+    outline: none;
+}
+header .search-icon{
+    margin-left: 4px;
+}
+header .browse{
+    margin-right: 6px;
+}
+
+.right{
+ width: 100%;
+ /* height: 100%; */
+ display: flex; 
+ justify-content: end;
+ align-items: end;
+}
+ .right .right-options{
+    width: 40%;
+    display: flex;
+    height: 100%;
+    margin-left: 1rem;
+    border-right: 1px solid white;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+ }
+ .right .right-btns{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: 20px;
+    gap: 2.5rem;
+    width: 45%;
+    
+ }
+ .right a{
+    text-decoration: none;
+    color: white;
+    opacity: 0.5;
+    font-weight: 600;
+    transform: 0.3s;
+ }
+ .right-options a:hover{
+    opacity: 1;
+ }
+ .right-btns button{
+
+    background: #000;
+    border: none;
+    font-size: 1rem;
+    border-radius: 100px;
+    padding: 2px 10px 2px 10px;
+    
+ }
+.right-btns i{
+margin-right: 10px;
+}
+.right-btns .install-app a:hover{
+   opacity: 1; 
+}
+.right-btns .sign-up a:hover{
+    opacity: 1;
+    font-size: 1.01rem;
+}
+.right-btns .log-in{
+    background-color: #fff;
+    padding: 8px 24px;
+}
+.right-btns .log-in:hover{
+    padding: 9px 25px;
+    opacity: 0.9;
+}
+.right-btns .log-in a{
+    color: #000;
+    opacity: 1;
+    
+}
+/* Main */
+.main{
+    display: flex;
+    height: 100vh;
+    width: 98%;
+    margin: auto;
+    padding: 0 1.5rem 0 1.5rem;
+}
+.main-content{
+    padding: 0 1.5rem 0 1.5rem;
+}
+/* card */
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card{
+    cursor: pointer;
+    padding: 1rem;
+    transition: 0.3s;
+    width: 150px;
+    border-radius: 0.5rem;
+    margin-left: 0.5rem;
+    margin-top: 1rem;
+    
+}
+.card:hover{
+    background: #232323;
+}
+.card img{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+.card .card-title{
+    font-weight: 600;
+}
+.card .card-info{
+    font-size: 0.75rem;
+    opacity: 0.5rem;
+   
+}
+.footer{
+    height:300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.line{
+    width: 90%;
+    height: 30%;
+    border-top: 1px solid white;
+    opacity: 0.4;
+}
+/* Sidebar */
+.main .sidebar{
+    width: 320px;
+    border-radius: 1rem;   /* 16 px*/
+    display: flex;
+    flex-direction: column;
+    
+}
+.sidebar .library{
+    background: #121212; /* #1f1f1f */
+    width: 100%;
+    height: 60%;
+    border-radius: 0.7rem;
+}
+.library .lib-options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 8px;
+    font-weight:600;
+    height: 12%;
+    width: 300px;
+}
+.lib-options a{
+    text-decoration: none;
+    color: #fff;
+}
+.lib-options .lib-opt-text{
+    margin-left: 5px;
+}
+.lib-options .plus{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+    margin-right: 3px;
+
+}
+.lib-options .plus:hover{
+    background: #1f1f1f;
+}
+
+
+.lib-boxes .playlist-box{
+    width: 82%;
+    height: 35%;
+    padding: 16px 20px;
+    margin: 8px 10px 30px 8px;
+    background: #1f1f1f;
+    border-radius: 0.5rem;
+}
+/* .lib-boxes{
+    overflow: scroll;
+    width: 100%;
+    height: 1000%;
+} */
+.playlist-box .box-p1{
+    font-weight: 600;
+    font-size:1rem;
+}
+.playlist-box .box-p2{
+    font-size: 0.9rem;
+    opacity: 0.75;
+}
+.playlist-box .playlist-btn{
+    height: 2rem;
+    width: 8rem;
+    padding: 4px 16px;
+    font-weight: 700;
+    border-radius: 100px;
+    background: #fff;
+}
+.podcast-btn{
+    padding: 4px 16px;
+    font-weight: 700;
+    border-radius: 100px;
+    background: #fff;
+    height: 2rem;
+}
+
+
+/* main content  */
+.main .main-content{
+flex: 1;
+border-radius: 1rem;   /* 16 px*/
+overflow: auto;
+margin-left: 10px;
+background: #121212;
+}
+
+/* Music Player */
+.main .music-player{
+bottom: 0;
+position: fixed;
+background: #000;
+height: 110px;
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.music-player .player{
+    width: 50%;
+}
+.music-player .album{
+    width: 25%;
+}
+.music-player .controls{
+    width: 25%;
+}
+.player-control-icons{
+    opacity: 0.7;
+    width: 1rem;
+    transition: 0.3s;
+}
+.player-control-icons:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+.player-controls{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 25px;
+}
+.player-controls .play-btn{
+    width: 2.5rem;
+    opacity: 1;
+}
+.playback-bar{
+    margin-top: 5px;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.playback-bar span{
+    font-size: 0.8rem;
+    opacity: 0.75;
+}
+.progress-bar{
+    width: 70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.progress-bar::-webkit-slider-runnable-track{
+    background-color: #dddddd;
+    border-radius: 100px;
+    height: 0.2rem;
+}
+.progress-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: #1bd760;
+    border-radius: 50%;
+    margin-top: -6px;
+}
